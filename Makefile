@@ -17,7 +17,7 @@ search_const_thread:
 #	./search_const_thread.out
 
 verify_const_thread:
-	gcc verify_const_thread.c -o verify_const_thread.out -lm
+	gcc -g verify_const_thread.c -o verify_const_thread.out -lm
 #	./verify_const_thread.out
 
 test_speed:
