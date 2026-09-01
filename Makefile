@@ -2,6 +2,9 @@ example :
 	g++ example.cpp -o example.out `pkg-config opencv4 --libs=opencv`
 	./example.out
 
+search_const_thread_fast:
+	gcc search_const_thread_fast.c -o search_const_thread_fast.out -O3 -march=native -pthread -ffloat-store -lm
+
 float_rep_as_int:
 	gcc float_rep_as_int.c -o float_rep_as_int.out
 
